@@ -126,6 +126,8 @@ class GameController extends AbstractController
             // On enregistre le jeu dans la BDD
             $gameRepository->save($game, true);
 
+            dd($game);
+
             return $this->redirectToRoute('app_game_index', [], Response::HTTP_SEE_OTHER);
         }
 

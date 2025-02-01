@@ -101,7 +101,7 @@ class HomeController extends AbstractController
 
     /**
      * Méthode permettant d'afficher la liste des jeux par filtre
-     * @Route("/gems/filter/{field}", name="app_filter")
+     * @Route("/games/filter/{field}", name="app_filter")
      * @param GameRepository $gameRepository
      * @param string $field
      * @return Response

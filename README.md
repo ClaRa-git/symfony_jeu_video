@@ -126,12 +126,24 @@ Après avoir lancé le docker, Faire :
 
 enlever le - dans le "docker-compose" (3 dans le dossier)
 
+commenter tout le contenu du fichier assets/bootstrp.js
+
 - ccomposer install
 - ccomposer create-project symfony/skeleton:"7.3.x-dev" ./
 DANS nnpm :
 - ccomposer require symfony/webpack-encore-bundle
+- dans webpack.config.json on va décommenter « enableSassLoader»
+- renommer app.css en .scss
 - nnpm (rentrer dans le container)
-- npm i
+- npm install
+- npm install sass-loader node-sass --save-dev
+- npm run build
+- dans app.js on commente stimulus et on ajoute :
+    - import './bootstrap.js';
+    - import { Tooltip, Toast, Popover } from 'bootstrap';
+    - import './bootstrap';
+- npm run build
+- dans base.html.twig
 - npm run watch
 
 PPUR REMETTRE A ZERO LA BASE :
